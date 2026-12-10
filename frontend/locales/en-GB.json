@@ -1,0 +1,10 @@
+{
+  "web": {
+    "app_name": "CliDen",
+    "app_tagline": "Modular Dental Clinic Management",
+    "menu_catalog": "Catalogue",
+    "menu_clinic_settings": "Clinic settings",
+    "postal_code": "Postcode",
+    "province": "County / Region"
+  }
+}
